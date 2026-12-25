@@ -1,0 +1,6 @@
+<U+001B>]0;cargo build<U+0007>==> Building tersely v0.1.0
+  fetching index ...
+[tersely: 29 identical lines elided, lines 3-31]
+   Compiling tersely v0.1.0
+    Finished dev profile in 0.50s
+<U+001B>[2~done<U+001B>7

@@ -1,0 +1,12 @@
+# Notes
+
+Intro text with a hard break.
+Second line of the paragraph.
+
+
+
+Another paragraph.
+
+[tersely: 59 blank lines elided, lines 10-68]
+- item one
+- item two

@@ -1,0 +1,20 @@
+[INFO] app: processed batch 1 rows=101
+[DEBUG] app: flush buffer 2
+[INFO] app: session 550e8400-e29b-41d4-a716-446655440003 opened addr=0xdeadbe03
+[INFO] app: heartbeat 4
+[INFO] app: processed batch 5 rows=105
+[DEBUG] app: flush buffer 6
+[INFO] app: session 550e8400-e29b-41d4-a716-446655440007 opened addr=0xdeadbe07
+[INFO] app: heartbeat 8
+[INFO] app: processed batch 9 rows=109
+[WARN] app: retry batch 10 attempt=2
+[INFO] app: session 550e8400-e29b-41d4-a716-446655440011 opened addr=0xdeadbe11
+[INFO] app: heartbeat 12
+[INFO] app: processed batch 13 rows=113
+[DEBUG] app: flush buffer 14
+[INFO] app: session 550e8400-e29b-41d4-a716-446655440015 opened addr=0xdeadbe15
+[INFO] app: heartbeat 16
+[INFO] app: processed batch 17 rows=117
+[ERROR] app: batch 18 rejected reason=timeout
+[INFO] app: session 550e8400-e29b-41d4-a716-446655440019 opened addr=0xdeadbe19
+[INFO] app: heartbeat 20

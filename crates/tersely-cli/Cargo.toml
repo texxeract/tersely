@@ -1,0 +1,28 @@
+[package]
+name = "tersely-cli"
+version = "0.1.0"
+description = "The tersely command-line tool: shapes stdin and keeps the full bytes in a content-addressed spool."
+readme = "../../README.md"
+keywords = ["compression", "logs", "json", "diff", "llm"]
+categories = ["command-line-utilities", "compression", "text-processing"]
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+tersely = { path = "../tersely", version = "0.1.0" }
+serde_json = "1.0.157"
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1", features = ["fs", "process"] }
+
+[[bin]]
+name = "tersely"
+path = "src/main.rs"
+# The library of the same name would have its documentation overwritten.
+doc = false
+
+[lints]
+workspace = true

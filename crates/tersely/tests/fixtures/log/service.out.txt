@@ -1,0 +1,14 @@
+2026-12-05T10:00:00Z INFO GET /api/items/1 status=200 ms=11
+2026-12-05T10:00:01Z INFO worker 2 heartbeat ok
+[tersely: 9 log lines elided, lines 3-11]
+2026-12-05T10:00:11Z WARN slow query took 950ms table=orders
+[tersely: 7 log lines elided, lines 13-19]
+2026-12-05T10:00:19Z WARN slow query took 1200ms table=orders
+[tersely: 4 log lines elided, lines 21-24]
+2026-12-05T10:00:24Z ERROR connection lost host=db1 attempt=3
+[tersely: 3 log lines elided, lines 26-28]
+2026-12-05T10:00:28Z INFO GET /api/items/29 status=200 ms=39
+2026-12-05T10:00:29Z INFO worker 30 heartbeat ok
+[tersely: 2 of 2 patterns of elided lines follow, each with its count]
+x12 <n>-<n>-<n>T<n>:<n>:<n>Z INFO GET <path> status=<n> ms=<n>
+x11 <n>-<n>-<n>T<n>:<n>:<n>Z INFO worker <n> heartbeat ok

@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: Apache-2.0
+# Pinned so local runs and CI measure the same compiler, clippy and rustfmt.
+# `rust-version` in Cargo.toml is the (older) minimum supported version.
+[toolchain]
+channel = "1.100.1"
+profile = "minimal"
+components = ["clippy", "rustfmt"]

@@ -1,0 +1,77 @@
+src/c0.rs-6-// ctx 6
+src/c0.rs-7-// ctx 7
+src/c0.rs:8:fn item_1() {}
+src/c0.rs-9-// ctx 9
+src/c0.rs-10-// ctx 10
+--
+src/c0.rs-14-// ctx 14
+src/c0.rs-15-// ctx 15
+src/c0.rs:16:fn item_2() {}
+src/c0.rs-17-// ctx 17
+src/c0.rs-18-// ctx 18
+--
+src/c1.rs-6-// ctx 6
+src/c1.rs-7-// ctx 7
+src/c1.rs:8:fn item_1() {}
+src/c1.rs-9-// ctx 9
+src/c1.rs-10-// ctx 10
+--
+src/c1.rs-14-// ctx 14
+src/c1.rs-15-// ctx 15
+src/c1.rs:16:fn item_2() {}
+src/c1.rs-17-// ctx 17
+src/c1.rs-18-// ctx 18
+--
+src/c1.rs-22-// ctx 22
+src/c1.rs-23-// ctx 23
+src/c1.rs:24:fn item_3() {}
+src/c1.rs-25-// ctx 25
+src/c1.rs-26-// ctx 26
+--
+src/c1.rs-30-// ctx 30
+src/c1.rs-31-// ctx 31
+src/c1.rs:32:fn item_4() {}
+src/c1.rs-33-// ctx 33
+src/c1.rs-34-// ctx 34
+--
+src/c1.rs-38-// ctx 38
+src/c1.rs-39-// ctx 39
+src/c1.rs:40:fn item_5() {}
+src/c1.rs-41-// ctx 41
+src/c1.rs-42-// ctx 42
+--
+src/c1.rs-46-// ctx 46
+src/c1.rs-47-// ctx 47
+src/c1.rs:48:fn item_6() {}
+src/c1.rs-49-// ctx 49
+src/c1.rs-50-// ctx 50
+--
+src/c1.rs-54-// ctx 54
+src/c1.rs-55-// ctx 55
+src/c1.rs:56:fn item_7() {}
+src/c1.rs-57-// ctx 57
+src/c1.rs-58-// ctx 58
+--
+src/c2.rs-6-// ctx 6
+src/c2.rs-7-// ctx 7
+src/c2.rs:8:fn item_1() {}
+src/c2.rs-9-// ctx 9
+src/c2.rs-10-// ctx 10
+--
+src/c2.rs-14-// ctx 14
+src/c2.rs-15-// ctx 15
+src/c2.rs:16:fn item_2() {}
+src/c2.rs-17-// ctx 17
+src/c2.rs-18-// ctx 18
+--
+src/c2.rs-22-// ctx 22
+src/c2.rs-23-// ctx 23
+src/c2.rs:24:fn item_3() {}
+src/c2.rs-25-// ctx 25
+src/c2.rs-26-// ctx 26
+--
+src/c2.rs-30-// ctx 30
+src/c2.rs-31-// ctx 31
+src/c2.rs:32:fn item_4() {}
+src/c2.rs-33-// ctx 33
+src/c2.rs-34-// ctx 34

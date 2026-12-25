@@ -1,0 +1,18 @@
+[INFO] app: processed batch 1 rows=101
+[DEBUG] app: flush buffer 2
+[INFO] app: session 550e8400-e29b-41d4-a716-446655440003 opened addr=0xdeadbe03
+[INFO] app: heartbeat 4
+[tersely: 5 log lines elided, lines 5-9]
+[WARN] app: retry batch 10 attempt=2
+[tersely: 3 log lines elided, lines 11-13]
+[DEBUG] app: flush buffer 14
+[tersely: 2 log lines elided, lines 15-16]
+[INFO] app: processed batch 17 rows=117
+[ERROR] app: batch 18 rejected reason=timeout
+[INFO] app: session 550e8400-e29b-41d4-a716-446655440019 opened addr=0xdeadbe19
+[INFO] app: heartbeat 20
+[tersely: 4 of 4 patterns of elided lines follow, each with its count]
+x3 [INFO] app: processed batch <n> rows=<n>
+x1 [DEBUG] app: flush buffer <n>
+x3 [INFO] app: session <uuid> opened addr=0x<hex>
+x3 [INFO] app: heartbeat <n>

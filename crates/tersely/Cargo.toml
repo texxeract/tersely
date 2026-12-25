@@ -1,0 +1,24 @@
+[package]
+name = "tersely"
+version = "0.1.0"
+description = "Deterministic per-content-type compression with reversible elision."
+readme = "../../README.md"
+keywords = ["compression", "logs", "json", "diff", "llm"]
+categories = ["compression", "text-processing"]
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+blake3 = "1"
+serde = { version = "1", features = ["derive"] }
+# Without `float_roundtrip`, a number in a shortened view can differ from the input in its last digit.
+serde_json = { version = "1.0.157", features = ["float_roundtrip"] }
+
+[lib]
+name = "tersely"
+
+[lints]
+workspace = true

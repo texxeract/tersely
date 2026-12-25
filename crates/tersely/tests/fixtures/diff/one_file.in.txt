@@ -1,0 +1,31 @@
+diff --git a/src/count.rs b/src/count.rs
+index 3f2a1c0..9b8d7e4 100644
+--- a/src/count.rs
++++ b/src/count.rs
+@@ -1,24 +1,24 @@
+ let v01 = 1;
+ let v02 = 2;
+ let v03 = 3;
+ let v04 = 4;
+ let v05 = 5;
+ let v06 = 6;
+-let v07 = 7;
++let v07 = 70;
+ let v08 = 8;
+ let v09 = 9;
+ let v10 = 10;
+ let v11 = 11;
+ let v12 = 12;
+ let v13 = 13;
+ let v14 = 14;
+ let v15 = 15;
+ let v16 = 16;
+ let v17 = 17;
+-let v18 = 18;
++let v18 = 180;
+ let v19 = 19;
+ let v20 = 20;
+ let v21 = 21;
+ let v22 = 22;
+ let v23 = 23;
+ let v24 = 24;

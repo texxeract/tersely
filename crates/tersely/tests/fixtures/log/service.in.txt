@@ -1,0 +1,30 @@
+2026-12-05T10:00:00Z INFO GET /api/items/1 status=200 ms=11
+2026-12-05T10:00:01Z INFO worker 2 heartbeat ok
+2026-12-05T10:00:02Z INFO GET /api/items/3 status=200 ms=13
+2026-12-05T10:00:03Z INFO worker 4 heartbeat ok
+2026-12-05T10:00:04Z INFO GET /api/items/5 status=200 ms=15
+2026-12-05T10:00:05Z INFO worker 6 heartbeat ok
+2026-12-05T10:00:06Z INFO GET /api/items/7 status=200 ms=17
+2026-12-05T10:00:07Z INFO worker 8 heartbeat ok
+2026-12-05T10:00:08Z INFO GET /api/items/9 status=200 ms=19
+2026-12-05T10:00:09Z INFO worker 10 heartbeat ok
+2026-12-05T10:00:10Z INFO GET /api/items/11 status=200 ms=21
+2026-12-05T10:00:11Z WARN slow query took 950ms table=orders
+2026-12-05T10:00:12Z INFO GET /api/items/13 status=200 ms=23
+2026-12-05T10:00:13Z INFO worker 14 heartbeat ok
+2026-12-05T10:00:14Z INFO GET /api/items/15 status=200 ms=25
+2026-12-05T10:00:15Z INFO worker 16 heartbeat ok
+2026-12-05T10:00:16Z INFO GET /api/items/17 status=200 ms=27
+2026-12-05T10:00:17Z INFO worker 18 heartbeat ok
+2026-12-05T10:00:18Z INFO GET /api/items/19 status=200 ms=29
+2026-12-05T10:00:19Z WARN slow query took 1200ms table=orders
+2026-12-05T10:00:20Z INFO GET /api/items/21 status=200 ms=31
+2026-12-05T10:00:21Z INFO worker 22 heartbeat ok
+2026-12-05T10:00:22Z INFO GET /api/items/23 status=200 ms=33
+2026-12-05T10:00:23Z INFO worker 24 heartbeat ok
+2026-12-05T10:00:24Z ERROR connection lost host=db1 attempt=3
+2026-12-05T10:00:25Z INFO worker 26 heartbeat ok
+2026-12-05T10:00:26Z INFO GET /api/items/27 status=200 ms=37
+2026-12-05T10:00:27Z INFO worker 28 heartbeat ok
+2026-12-05T10:00:28Z INFO GET /api/items/29 status=200 ms=39
+2026-12-05T10:00:29Z INFO worker 30 heartbeat ok

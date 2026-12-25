@@ -1,0 +1,21 @@
+[tersely: 1 failing tests, named on the next line]
+tests/test_calc.py::test_case_12
+============================= test session starts ==============================
+platform linux -- Python 3.12.1, pytest-8.1.1, pluggy-1.4.0
+collected 31 items
+
+[tersely: 12 progress and passing lines elided, lines 5-16]
+tests/test_calc.py::test_case_12 FAILED [ 41%]
+[tersely: 18 progress and passing lines elided, lines 18-35]
+
+=================================== FAILURES ===================================
+________________________________ test_case_12 _________________________________
+
+    def test_case_12():
+>       assert 12 * 2 == 25
+E       assert 24 == 25
+
+tests/test_calc.py:9: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_calc.py::test_case_12 - assert 24 == 25
+========================= 1 failed, 30 passed in 0.12s =========================

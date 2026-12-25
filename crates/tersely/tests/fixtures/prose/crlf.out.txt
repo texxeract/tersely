@@ -1,0 +1,10 @@
+Release notes
+
+Fixed the parser.
+Fixed the parser.
+Fixed the parser.
+
+
+Thanks.
+Retrying the upload.
+[tersely: 5 identical lines elided, lines 10-14]

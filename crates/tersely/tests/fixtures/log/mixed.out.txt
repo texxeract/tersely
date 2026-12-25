@@ -1,0 +1,17 @@
+INFO fetched page 1 from /data/p1
+  at handler (app.js:2:5)
+request 3 failed with ERROR code=5
+[tersely: 2 log lines elided, lines 4-5]
+request 6 failed with ERROR code=5
+[tersely: 2 log lines elided, lines 7-8]
+node 9 status WARN queue deep
+[tersely: 2 log lines elided, lines 10-11]
+node 12 status WARN queue deep
+[tersely: 2 log lines elided, lines 13-14]
+node 15 status WARN queue deep
+INFO fetched page 16 from /data/p16
+  at handler (app.js:17:5)
+request 18 failed with ERROR code=5
+[tersely: 2 of 2 patterns of elided lines follow, each with its count]
+x4 INFO fetched page <n> from <path>
+x4   at handler (app.js:<n>:<n>)

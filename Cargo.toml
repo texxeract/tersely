@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: Apache-2.0
+[workspace]
+resolver = "3"
+members = ["crates/tersely", "crates/tersely-cli"]
+
+[workspace.package]
+edition = "2024"
+# Minimum supported Rust version.
+rust-version = "1.93.0"
+authors = ["Texxeract"]
+license = "Apache-2.0"
+repository = "https://github.com/texxeract/tersely"
+
+[workspace.lints.rust]
+missing_docs = "deny"
+unsafe_code = "deny"
+unused_results = "deny"
+
+[workspace.lints.clippy]
+pedantic = { level = "deny", priority = -1 }
+nursery = { level = "deny", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+todo = "deny"
+unimplemented = "deny"
+unreachable = "deny"
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"

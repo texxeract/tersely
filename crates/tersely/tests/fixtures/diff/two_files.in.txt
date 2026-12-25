@@ -1,0 +1,48 @@
+diff --git a/src/old_name.rs b/src/new_name.rs
+similarity index 88%
+rename from src/old_name.rs
+rename to src/new_name.rs
+index 41c5d0e..7a92b3f 100644
+--- a/src/old_name.rs
++++ b/src/new_name.rs
+@@ -1,12 +1,12 @@
+ fn f01() {}
+ fn f02() {}
+ fn f03() {}
+ fn f04() {}
+ fn f05() {}
+ fn f06() {}
+-fn f07() {}
++fn f07() -> u8 { 7 }
+ fn f08() {}
+ fn f09() {}
+ fn f10() {}
+ fn f11() {}
+ fn f12() {}
+diff --git a/src/util.rs b/src/util.rs
+index 0d1e2f3..4a5b6c7 100644
+--- a/src/util.rs
++++ b/src/util.rs
+@@ -3,9 +3,9 @@
+ let g01 = 1;
+ let g02 = 2;
+-let g03 = 3;
++let g03 = 30;
+ let g04 = 4;
+ let g05 = 5;
+ let g06 = 6;
+ let g07 = 7;
+ let g08 = 8;
+ let g09 = 9;
+@@ -40,10 +40,11 @@
+ let g10 = 10;
+ let g11 = 11;
+ let g12 = 12;
+ let g13 = 13;
+ let g14 = 14;
++let extra = 0;
+ let g15 = 15;
+ let g16 = 16;
+ let g17 = 17;
+ let g18 = 18;
+ let g19 = 19;
